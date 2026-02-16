@@ -1,0 +1,1 @@
+This is a simple project made to understand how neural networks work mathematically. In the dataset folder samples of the original data are given, you could check the original dataset at https://www.kaggle.com/code/wwsalmon/simple-mnist-nn-from-scratch-numpy-no-tf-keras. The project is originally made by Samson Zhang on youtube.
